@@ -33,7 +33,7 @@ jobs:
         run: pipenv run tests
 
       - name: SonarCloud Scan
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         with:
           args: >
             -Dsonar.projectVersion=${{ github.sha }}
